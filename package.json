@@ -1,0 +1,22 @@
+{
+  "name": "polymarket-copy-signals",
+  "version": "1.0.0",
+  "description": "Telegram alerts when top Polymarket traders open new positions",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "node-cron": "^3.0.3",
+    "node-telegram-bot-api": "^0.66.0",
+    "sql.js": "^1.11.0"
+  }
+}
